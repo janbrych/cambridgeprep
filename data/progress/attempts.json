@@ -119,5 +119,30 @@
     ],
     "id": "6ac49f9a-340a-4c78-8a3f-a33affd4c75c",
     "timestamp": "2026-12-07T12:02:59.027Z"
+  },
+  {
+    "exerciseId": "mcc-c2-2",
+    "level": "C2",
+    "part": "multiple_choice_cloze",
+    "answers": {
+      "1": "B",
+      "2": "D",
+      "3": "C",
+      "4": "D",
+      "5": "B",
+      "6": "B",
+      "7": "C"
+    },
+    "score": 3,
+    "maxScore": 8,
+    "flaggedForReview": [
+      "1",
+      "2",
+      "6",
+      "7",
+      "8"
+    ],
+    "id": "265953a6-2184-4979-a191-c970c61ab2f3",
+    "timestamp": "2026-12-07T12:05:40.640Z"
   }
 ]
