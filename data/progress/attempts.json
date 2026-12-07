@@ -144,5 +144,30 @@
     ],
     "id": "265953a6-2184-4979-a191-c970c61ab2f3",
     "timestamp": "2026-12-07T12:05:40.640Z"
+  },
+  {
+    "exerciseId": "oc-c1-2",
+    "level": "C1",
+    "part": "open_cloze",
+    "answers": {
+      "1": "of",
+      "2": "that",
+      "3": "even",
+      "4": "in",
+      "5": "for",
+      "6": "On",
+      "7": "they",
+      "8": "made"
+    },
+    "score": 4,
+    "maxScore": 8,
+    "flaggedForReview": [
+      "2",
+      "5",
+      "6",
+      "8"
+    ],
+    "id": "c50f136b-dcc7-4cad-b0f3-de45d19380ce",
+    "timestamp": "2026-12-07T12:07:21.271Z"
   }
 ]
